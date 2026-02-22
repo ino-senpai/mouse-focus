@@ -1,0 +1,13 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Visual Studio / VS Code local files
+.vs/
+*.user
